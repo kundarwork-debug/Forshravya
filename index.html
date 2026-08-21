@@ -3,30 +3,37 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Shravya ❤️</title>
+<title>For My Beautiful Wife, Shravya ❤️</title>
 
+<!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,400&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "Poppins", Arial, sans-serif;
 }
 
 body {
     min-height: 100vh;
     background:
-        radial-gradient(circle at top, #ff4d88, transparent 35%),
-        linear-gradient(135deg, #16001f, #3b082f, #120016);
-    color: white;
+        radial-gradient(circle at top, #e63974, transparent 40%),
+        radial-gradient(circle at bottom, #800f4f, transparent 40%),
+        linear-gradient(135deg, #0d0014, #260320, #0a000e);
+    color: #fff;
+    font-family: "Poppins", sans-serif;
     overflow-x: hidden;
 }
 
-/* Floating Hearts */
+/* Elegant Serifs for Key Headlines */
+h1, h2, .quote-font {
+    font-family: "Cormorant Garamond", serif;
+}
+
+/* Floating Hearts & Sparkles */
 .heart {
     position: fixed;
     bottom: -50px;
@@ -41,171 +48,201 @@ body {
         opacity: 0;
     }
     15% {
-        opacity: 1;
+        opacity: 0.9;
     }
     100% {
-        transform: translateY(-110vh) rotate(360deg);
+        transform: translateY(-115vh) rotate(360deg);
         opacity: 0;
     }
 }
 
-/* Main Container */
+/* Container */
 .container {
     width: 90%;
-    max-width: 900px;
+    max-width: 950px;
     margin: auto;
-    padding: 70px 0;
-    text-align: center;
+    padding: 60px 0 100px 0;
     position: relative;
     z-index: 2;
 }
 
 /* Hero Section */
 .hero {
-    min-height: 80vh;
+    min-height: 85vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    text-align: center;
 }
 
-.small {
-    font-size: 18px;
-    letter-spacing: 3px;
-    opacity: 0.8;
-    text-transform: uppercase;
-}
-
-.hero h1 {
-    font-size: clamp(50px, 10vw, 95px);
-    margin: 15px 0;
-    background: linear-gradient(90deg, #fff, #ff82b2, #fff);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    animation: glow 2s infinite alternate;
-}
-
-@keyframes glow {
-    from { filter: drop-shadow(0 0 5px #ff4f91); }
-    to { filter: drop-shadow(0 0 25px #ff4f91); }
-}
-
-.hero p {
-    font-size: 21px;
-    max-width: 600px;
-    line-height: 1.7;
-    opacity: 0.9;
-}
-
-.scroll {
-    margin-top: 50px;
-    animation: bounce 1.5s infinite;
-    font-size: 15px;
-    opacity: 0.7;
-}
-
-@keyframes bounce {
-    50% { transform: translateY(12px); }
-}
-
-/* Glass Cards */
-.card {
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
+.badge {
+    display: inline-block;
+    padding: 6px 18px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 30px;
-    padding: 40px 30px;
-    margin: 30px 0;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-}
-
-.card h2 {
-    font-size: 35px;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #ffd1e3;
     margin-bottom: 20px;
 }
 
-.card p {
-    font-size: 18px;
-    line-height: 1.9;
-    color: #ffeaf3;
+.hero h1 {
+    font-size: clamp(48px, 9vw, 90px);
+    font-weight: 700;
+    line-height: 1.1;
+    background: linear-gradient(90deg, #ffffff, #ffb3ce, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 20px rgba(255, 77, 136, 0.45));
 }
 
-/* Reasons Grid */
-.reasons {
+.hero p {
+    font-size: clamp(17px, 3.5vw, 22px);
+    max-width: 650px;
+    margin-top: 20px;
+    line-height: 1.8;
+    color: #ffe6f0;
+    font-weight: 300;
+}
+
+.scroll-down {
+    margin-top: 45px;
+    font-size: 14px;
+    color: #ff9ac2;
+    letter-spacing: 2px;
+    animation: bounce 1.8s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(10px); }
+}
+
+/* Glassmorphism Cards */
+.card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 28px;
+    padding: 45px 35px;
+    margin: 35px 0;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.card h2 {
+    font-size: clamp(32px, 5vw, 44px);
+    color: #ff8cb6;
+    margin-bottom: 20px;
+}
+
+/* Vows / Why You Grid */
+.grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
-    margin-top: 25px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
 }
 
-.reason {
-    padding: 25px 15px;
-    background: rgba(255, 255, 255, 0.08);
+.grid-item {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 20px;
-    transition: 0.4s ease;
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 30px 20px;
+    transition: transform 0.3s ease, background 0.3s ease;
 }
 
-.reason:hover {
-    transform: translateY(-8px) scale(1.03);
-    background: rgba(255, 105, 160, 0.22);
+.grid-item:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 105, 160, 0.18);
 }
 
-.reason span {
+.grid-item .icon {
+    font-size: 38px;
+    margin-bottom: 12px;
     display: block;
-    font-size: 35px;
-    margin-bottom: 10px;
 }
 
-/* Love Letter */
+.grid-item h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.grid-item p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #ffd6e6;
+}
+
+/* Wife Appreciation Letter */
 .letter {
     text-align: left;
+    max-width: 800px;
+    margin: 35px auto;
 }
 
 .letter p {
-    margin-bottom: 18px;
+    font-size: 17px;
+    line-height: 2;
+    color: #ffebf4;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+.letter b {
+    color: #fff;
+    font-weight: 600;
 }
 
 .signature {
     text-align: right;
-    margin-top: 30px;
-    font-size: 22px;
-    color: #ff9ac2;
-    font-weight: 600;
+    margin-top: 35px;
+    font-size: 24px;
+    font-family: "Cormorant Garamond", serif;
+    font-style: italic;
+    color: #ff9ec4;
 }
 
 /* Buttons */
-button {
-    margin-top: 25px;
+.btn {
     border: none;
-    padding: 16px 35px;
+    outline: none;
+    padding: 16px 36px;
     border-radius: 50px;
-    background: linear-gradient(90deg, #ff3d81, #ff72a8);
+    background: linear-gradient(90deg, #ff3d81, #ff75a8);
     color: white;
-    font-size: 18px;
+    font-size: 16px;
     font-weight: 600;
     cursor: pointer;
-    box-shadow: 0 10px 30px rgba(255, 61, 129, 0.35);
-    transition: 0.3s transform, 0.3s box-shadow;
+    box-shadow: 0 10px 25px rgba(255, 61, 129, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 25px;
 }
 
-button:hover {
-    transform: scale(1.06);
-    box-shadow: 0 15px 35px rgba(255, 61, 129, 0.55);
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 14px 35px rgba(255, 61, 129, 0.6);
 }
 
-/* Secret Message */
-#secret {
+/* Interactive Surprise Box */
+#surpriseBox {
     display: none;
     margin-top: 30px;
-    animation: appear 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    animation: fadeInScale 0.7s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
-@keyframes appear {
+@keyframes fadeInScale {
     from {
         opacity: 0;
-        transform: scale(0.85);
+        transform: scale(0.9);
     }
     to {
         opacity: 1;
@@ -213,36 +250,29 @@ button:hover {
     }
 }
 
-.big-love {
-    font-size: clamp(38px, 8vw, 70px);
-    margin: 20px 0;
-    color: #ff7eaf;
-    font-weight: 700;
+.highlight-text {
+    font-size: clamp(28px, 5vw, 44px);
+    font-family: "Cormorant Garamond", serif;
+    color: #ff8cb6;
+    margin-bottom: 10px;
 }
 
-/* Final Section */
-.final {
-    min-height: 60vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+/* Final Footer Section */
+.footer-section {
+    text-align: center;
+    padding: 60px 0 20px 0;
 }
 
-.final h2 {
-    font-size: clamp(35px, 7vw, 65px);
+.footer-section h2 {
+    font-size: clamp(36px, 6vw, 60px);
+    margin-bottom: 10px;
 }
 
-.final p {
-    margin-top: 15px;
-    font-size: 20px;
-}
-
-/* Custom Popup Modal */
+/* Popup Modal */
 .modal-overlay {
     position: fixed;
     inset: 0;
-    background: rgba(0, 0, 0, 0.7);
+    background: rgba(0, 0, 0, 0.75);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
     display: flex;
@@ -260,15 +290,15 @@ button:hover {
 }
 
 .modal-box {
-    background: linear-gradient(135deg, rgba(255, 77, 136, 0.25), rgba(40, 0, 50, 0.85));
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    padding: 40px 30px;
-    border-radius: 25px;
-    max-width: 480px;
+    background: linear-gradient(135deg, rgba(255, 77, 136, 0.3), rgba(35, 0, 45, 0.95));
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 45px 35px;
+    border-radius: 26px;
+    max-width: 500px;
     width: 90%;
     text-align: center;
-    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
-    transform: scale(0.8);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+    transform: scale(0.85);
     transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
@@ -277,41 +307,26 @@ button:hover {
 }
 
 .modal-box h3 {
-    font-size: 26px;
+    font-size: 32px;
+    font-family: "Cormorant Garamond", serif;
+    color: #ff8cb6;
     margin-bottom: 15px;
-    color: #ff82b2;
 }
 
 .modal-box p {
-    font-size: 18px;
+    font-size: 16px;
     line-height: 1.8;
-    color: #fff;
+    color: #fce4ec;
     margin-bottom: 25px;
 }
 
-/* Mobile Responsiveness */
-@media (max-width: 600px) {
-    .container {
-        width: 92%;
-        padding: 40px 0;
-    }
-    .hero {
-        min-height: 90vh;
-    }
-    .hero p {
-        font-size: 17px;
+/* Responsive */
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
     }
     .card {
-        padding: 30px 20px;
-    }
-    .card h2 {
-        font-size: 28px;
-    }
-    .card p {
-        font-size: 16px;
-    }
-    .reasons {
-        grid-template-columns: 1fr;
+        padding: 35px 22px;
     }
 }
 </style>
@@ -321,166 +336,139 @@ button:hover {
 
 <div class="container">
 
+    <!-- HERO SECTION -->
     <section class="hero">
-        <div class="small">A little something for</div>
+        <div class="badge">To My Dearest Wife</div>
         <h1>Shravya ❤️</h1>
         <p>
-            There are billions of people in this world...
-            <br>
-            but somehow my heart chose you.
+            Of all the paths my life could have taken, the best thing that ever happened to me was walking right into yours.
         </p>
-        <div class="scroll">↓ Scroll slowly ↓</div>
+        <div class="scroll-down">↓ SCROLL DOWN ↓</div>
     </section>
 
+    <!-- WHAT YOU MEAN TO ME -->
     <div class="card">
-        <h2>Hey Shravya 🌸</h2>
-        <p>Ye website kisi special occasion ke liye nahi hai.</p>
-        <br>
-        <p>
-            Bas isliye hai kyunki kabhi-kabhi dil mein
-            jo feelings hoti hain na...
-            unhe words mein bolna mushkil hota hai.
-        </p>
-        <br>
-        <p>
-            Isliye socha...
-            <br><br>
-            <b>ek chhoti si duniya bana doon, sirf tumhare liye. ❤️</b>
-        </p>
-    </div>
-
-    <div class="card">
-        <h2>Why You? ❤️</h2>
-        <div class="reasons">
-            <div class="reason">
-                <span>😊</span>
-                Your smile
+        <h2>My Home, My Wife, My Best Friend 🌸</h2>
+        <div class="grid">
+            <div class="grid-item">
+                <span class="icon">🏡</span>
+                <h3>My Safe Place</h3>
+                <p>No matter how chaotic the world gets, coming back to you brings everything into peace.</p>
             </div>
-            <div class="reason">
-                <span>👀</span>
-                Your beautiful eyes
+            <div class="grid-item">
+                <span class="icon">✨</span>
+                <h3>My Inspiration</h3>
+                <p>The grace, warmth, and strength you bring into our lives makes me want to be better every single day.</p>
             </div>
-            <div class="reason">
-                <span>🌸</span>
-                Your presence
-            </div>
-            <div class="reason">
-                <span>❤️</span>
-                Your heart
-            </div>
-            <div class="reason">
-                <span>🥰</span>
-                The way you are
-            </div>
-            <div class="reason">
-                <span>✨</span>
-                Simply... YOU
+            <div class="grid-item">
+                <span class="icon">💍</span>
+                <h3>My Forever</h3>
+                <p>Choosing you once was easy; choosing you every single morning is the greatest joy of my life.</p>
             </div>
         </div>
     </div>
 
+    <!-- HEARTFELT LETTER -->
     <div class="card letter">
-        <h2>💌 Dear Shravya...</h2>
+        <h2 style="text-align: center;">💌 A Letter To Shravya</h2>
         <p>
-            Mujhe nahi pata ki main kab tumse itna attach ho gaya.
-            Kab tumhari smile meri favourite cheez ban gayi.
-            Kab tumhari ek chhoti si baat bhi mere liye important hone lagi.
+            <b>Dear Shravya,</b>
         </p>
         <p>
-            Bas itna pata hai ki tum meri life ka ek bahut beautiful part ho.
+            Marriage is made of thousands of little moments: sharing quiet mornings, laughing over silly jokes, cooking together, and simply existing in the same room knowing everything is right.
         </p>
         <p>
-            Tumhare saath baat karna, tumhe dekhna, tumhari care karna... mujhe genuinely happy karta hai.
+            I made this little space just to remind you of something I don’t say often enough: thank you for making our life so warm, so vibrant, and so full of love.
         </p>
-        <p style="text-align:center; font-size:24px; margin-top:25px;">
-            <b>I REALLY, REALLY LOVE YOU. ❤️</b>
+        <p>
+            You are not just the love of my life—you are my partner in every dream, every smile, and every step forward.
         </p>
-        <div class="signature">— Prasad ❤️</div>
+        <p style="text-align:center; font-size:22px; margin-top:25px; color:#ff9ec4;">
+            <b>I Love You, Today and for Every Tomorrow. ❤️</b>
+        </p>
+        <div class="signature">— Your Loving Husband, Prasad</div>
     </div>
 
+    <!-- SURPRISE BUTTON -->
     <div class="card">
-        <h2>🎁 One Little Surprise</h2>
-        <p>
-            Shravya, ek button hai...
-            <br>
-            aur iske andar ek chhoti si feeling chhupi hai.
+        <h2>🎁 A Little Promise</h2>
+        <p style="color: #ffd6e6; font-size: 16px;">
+            Click below for a reminder that never changes.
         </p>
-        <button onclick="showSecret()">Click Me ❤️</button>
+        <button class="btn" onclick="revealSurprise()">Open Message ✨</button>
 
-        <div id="secret">
-            <div class="big-love">I LOVE YOU</div>
-            <p>
-                Aaj ❤️<br>
-                Kal ❤️<br>
-                Aur har beautiful moment mein ❤️
+        <div id="surpriseBox">
+            <div class="highlight-text">Always By Your Side</div>
+            <p style="color: #ffe6f0; line-height: 1.8;">
+                In every season of life, through every high and every low, I will always be right here cheering for you, protecting your smile, and holding your hand. ❤️
             </p>
         </div>
     </div>
 
-    <section class="final">
-        <div style="font-size:70px;">❤️</div>
-        <h2>Prasad ❤️ Shravya</h2>
-        <p>
-            Some people become a chapter...
-            <br>
-            but you became my favourite story.
+    <!-- FOOTER SECTION -->
+    <section class="footer-section">
+        <div style="font-size: 65px; margin-bottom: 10px;">❤️</div>
+        <h2>Prasad & Shravya</h2>
+        <p style="color: #ffd6e6; font-size: 18px; font-weight: 300;">
+            Building our forever, one beautiful day at a time.
         </p>
-        <button onclick="finalLove()">One Last Thing 💕</button>
+        <button class="btn" onclick="showPopup()">One Last Note 💕</button>
     </section>
 
 </div>
 
-<div class="modal-overlay" id="customModal">
+<!-- POPUP MODAL -->
+<div class="modal-overlay" id="wifeModal">
     <div class="modal-box">
         <h3>Shravya ❤️</h3>
         <p>
-            Bas ek baat yaad rakhna...<br><br>
-            Prasad loves you more than he can put into words. 🥹❤️
+            Thank you for being the heart of our home and the joy in my everyday life.<br><br>
+            I love you endlessly, my beautiful wife. 🥹✨
         </p>
-        <button onclick="closeModal()">Forever & Always ✨</button>
+        <button class="btn" onclick="closePopup()">Always & Forever 🌸</button>
     </div>
 </div>
 
 <script>
-/* Floating Hearts */
-const emojis = ["❤️", "💖", "💕", "💗", "💓", "💘", "🥰", "✨"];
+/* Floating Heart Animation */
+const symbols = ["❤️", "💖", "✨", "🌸", "💍", "💕", "🥰"];
 
-function createHeart() {
-    const heart = document.createElement("div");
-    heart.className = "heart";
-    heart.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
-    heart.style.left = Math.random() * 100 + "vw";
-    heart.style.fontSize = (20 + Math.random() * 30) + "px";
-    heart.style.animationDuration = (4 + Math.random() * 5) + "s";
-    document.body.appendChild(heart);
+function spawnHeart() {
+    const el = document.createElement("div");
+    el.className = "heart";
+    el.innerHTML = symbols[Math.floor(Math.random() * symbols.length)];
+    el.style.left = Math.random() * 95 + "vw";
+    el.style.fontSize = (18 + Math.random() * 26) + "px";
+    el.style.animationDuration = (4.5 + Math.random() * 4.5) + "s";
+    document.body.appendChild(el);
 
     setTimeout(() => {
-        heart.remove();
+        el.remove();
     }, 9000);
 }
 
-setInterval(createHeart, 450);
+setInterval(spawnHeart, 500);
 
-/* Secret Button Action */
-function showSecret() {
-    document.getElementById("secret").style.display = "block";
-    for (let i = 0; i < 30; i++) {
-        setTimeout(createHeart, i * 80);
+/* Reveal Message */
+function revealSurprise() {
+    document.getElementById("surpriseBox").style.display = "block";
+    for (let i = 0; i < 25; i++) {
+        setTimeout(spawnHeart, i * 70);
     }
 }
 
-/* Final Button Modal & Burst */
-function finalLove() {
-    for (let i = 0; i < 60; i++) {
-        setTimeout(createHeart, i * 40);
+/* Modal Functions */
+function showPopup() {
+    for (let i = 0; i < 40; i++) {
+        setTimeout(spawnHeart, i * 40);
     }
     setTimeout(() => {
-        document.getElementById("customModal").classList.add("active");
-    }, 800);
+        document.getElementById("wifeModal").classList.add("active");
+    }, 600);
 }
 
-function closeModal() {
-    document.getElementById("customModal").classList.remove("active");
+function closePopup() {
+    document.getElementById("wifeModal").classList.remove("active");
 }
 </script>
 
